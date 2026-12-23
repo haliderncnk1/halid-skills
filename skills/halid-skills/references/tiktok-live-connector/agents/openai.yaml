@@ -1,0 +1,12 @@
+interface:
+  display_name: Tiktok Live Connector
+  short_description: Help with Tiktok Live Connector tasks
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

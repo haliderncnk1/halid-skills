@@ -1,0 +1,140 @@
+{
+  "name": "halid-skills",
+  "version": "1.0.0",
+  "date": "2026-12-23",
+  "modules": [
+    {
+      "id": "frontend-design",
+      "title": "Web arayüzü",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "entry": "references/frontend-design/PLAYBOOK.md",
+      "files": 4,
+      "bytes": 21205,
+      "notice": "references/frontend-design/LICENSE.txt"
+    },
+    {
+      "id": "mobile-design",
+      "title": "Mobil tasarım",
+      "source": "https://github.com/rubenglez/mobile-design",
+      "entry": "references/mobile-design/PLAYBOOK.md",
+      "files": 23,
+      "bytes": 143077,
+      "notice": "references/mobile-design/LICENSE"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "title": "UI/UX Pro Max",
+      "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "entry": "references/ui-ux-pro-max/PLAYBOOK.md",
+      "files": 52,
+      "bytes": 3488090,
+      "notice": "references/ui-ux-pro-max/LICENSE"
+    },
+    {
+      "id": "clean-architecture",
+      "title": "Clean Architecture",
+      "source": "https://github.com/wondelai/skills/tree/main/clean-architecture",
+      "entry": "references/clean-architecture/PLAYBOOK.md",
+      "files": 10,
+      "bytes": 112930,
+      "notice": "references/clean-architecture/LICENSE"
+    },
+    {
+      "id": "android-apk-guide",
+      "title": "Android APK",
+      "source": "https://github.com/android/skills",
+      "entry": "references/android-apk-guide/PLAYBOOK.md",
+      "files": 3,
+      "bytes": 10453,
+      "snapshot": "8e780adf75c24cefcd8d0f239c4b9cd0a4227724",
+      "scope": "Özel APK rehberi ve 44 Android konu bağlantısı. Dış araçlar ve bağlantı hedefleri pakete dahil değildir."
+    },
+    {
+      "id": "flutter-agent-plugins",
+      "title": "Flutter ve Dart",
+      "source": "https://github.com/flutter/agent-plugins",
+      "entry": "references/flutter-agent-plugins/PLAYBOOK.md",
+      "files": 36,
+      "bytes": 237131,
+      "snapshot": "4525385100af3536abbe04230bcf2fea265ae56d",
+      "notice": "references/flutter-agent-plugins/LICENSE"
+    },
+    {
+      "id": "react-native-skills",
+      "title": "React Native",
+      "source": "https://github.com/callstackincubator/agent-skills",
+      "entry": "references/react-native-skills/PLAYBOOK.md",
+      "files": 122,
+      "bytes": 6982179,
+      "snapshot": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+      "notice": "references/react-native-skills/LICENSE"
+    },
+    {
+      "id": "threejs-game-skills",
+      "title": "Three.js oyunları",
+      "source": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "entry": "references/threejs-game-skills/PLAYBOOK.md",
+      "files": 89,
+      "bytes": 716169,
+      "snapshot": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+      "notice": "references/threejs-game-skills/LICENSE"
+    },
+    {
+      "id": "blender-image-to-3d",
+      "title": "Blender ile 3B model",
+      "source": "https://github.com/majidmanzarpour/blender-game-skills",
+      "entry": "references/blender-image-to-3d/PLAYBOOK.md",
+      "files": 17,
+      "bytes": 174153,
+      "notice": "references/blender-image-to-3d/LICENSE"
+    },
+    {
+      "id": "tiktok-live-connector",
+      "title": "TikTok LIVE",
+      "source": "https://github.com/zerodytrash/TikTok-Live-Connector",
+      "entry": "references/tiktok-live-connector/PLAYBOOK.md",
+      "files": 5,
+      "bytes": 77164,
+      "scope": "Özel entegrasyon rehberi ve API belgesi. Node.js kütüphanesi ayrıca gerekir.",
+      "notice": "references/tiktok-live-connector/LICENSE"
+    },
+    {
+      "id": "remotion-best-practices",
+      "title": "Remotion",
+      "source": "https://github.com/remotion-dev/skills",
+      "entry": "references/remotion-best-practices/PLAYBOOK.md",
+      "files": 131,
+      "bytes": 453446,
+      "scope": "Hesapta bulunan Remotion 4.0.551 rehberleri. Harici program ve hizmetler dahil değildir."
+    },
+    {
+      "id": "maplibre-agent-skills",
+      "title": "MapLibre",
+      "source": "https://github.com/maplibre/maplibre-agent-skills",
+      "entry": "references/maplibre-agent-skills/PLAYBOOK.md",
+      "files": 16,
+      "bytes": 191732,
+      "snapshot": "fcad4412cdee9b535c2a004bc3bfbacb91eaea23",
+      "notice": "references/maplibre-agent-skills/LICENSE.md"
+    },
+    {
+      "id": "mapbox-agent-skills",
+      "title": "Mapbox",
+      "source": "https://github.com/mapbox/mapbox-agent-skills",
+      "entry": "references/mapbox-agent-skills/PLAYBOOK.md",
+      "files": 174,
+      "bytes": 1814454,
+      "snapshot": "e0cc1e11dcfa503235cb3b543993e06c98870fa1",
+      "notice": "references/mapbox-agent-skills/LICENSE.md"
+    },
+    {
+      "id": "playwright-cli",
+      "title": "Playwright CLI",
+      "source": "https://github.com/microsoft/playwright-cli",
+      "entry": "references/playwright-cli/PLAYBOOK.md",
+      "files": 14,
+      "bytes": 90713,
+      "notice": "references/playwright-cli/LICENSE"
+    }
+  ]
+}

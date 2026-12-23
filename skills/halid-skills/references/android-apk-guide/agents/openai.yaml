@@ -1,0 +1,13 @@
+interface:
+  display_name: Android APK Guide
+  short_description: Build, test and verify Android APK variants
+  default_prompt: Use $android-apk-guide to verify my Android build.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

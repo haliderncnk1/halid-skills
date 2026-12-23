@@ -1,0 +1,13 @@
+interface:
+  display_name: playwright cli
+  short_description: Automate browser interactions, test web pages and work with Playwright
+    tests.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

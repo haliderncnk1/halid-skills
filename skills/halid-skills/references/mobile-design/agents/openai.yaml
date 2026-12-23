@@ -1,0 +1,20 @@
+interface:
+  display_name: mobile design
+  short_description: Senior mobile product design for iOS and Android apps, independent
+    of framework. Shapes briefs, designs screens and flows, critiques and polishes
+    existing UI, hardens states and edge cases, and adapts designs across platforms
+    and window sizes. Use for any mobile app UX or UI work, including navigation,
+    information architecture, forms, onboarding, empty and error states, visual direction,
+    design tokens, typography, color, dark mode, motion, gestures, haptics, accessibility,
+    microcopy, adaptive layouts, localization, platform conventions (Apple HIG, Material
+    Design), design reviews, or making an app feel less generic, whatever the stack
+    (native, cross-platform, or a mobile web app).
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

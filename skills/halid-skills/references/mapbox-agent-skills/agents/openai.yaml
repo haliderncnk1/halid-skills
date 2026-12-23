@@ -1,0 +1,14 @@
+interface:
+  default_prompt: Use $mapbox-agent-skills to review my project and implement the
+    requested changes.
+  display_name: Mapbox Agent Skills
+  short_description: Implement Mapbox maps, search and navigation
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

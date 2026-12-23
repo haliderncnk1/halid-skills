@@ -1,0 +1,4 @@
+interface:
+  display_name: "Halid Skills"
+  short_description: "Web, mobil, oyun, harita, video ve test için 14 rehber"
+  default_prompt: "$halid-skills ile projeme uygun rehberleri seç, istenen değişikliği uygula ve sonucu doğrula."

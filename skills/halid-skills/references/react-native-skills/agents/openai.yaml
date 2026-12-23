@@ -1,0 +1,14 @@
+interface:
+  default_prompt: Use $react-native-skills to review my project and implement the
+    requested changes.
+  display_name: React Native Skills
+  short_description: Build and optimize React Native applications
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

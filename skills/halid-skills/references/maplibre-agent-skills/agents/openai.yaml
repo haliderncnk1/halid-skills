@@ -1,0 +1,14 @@
+interface:
+  default_prompt: Use $maplibre-agent-skills to review my project and implement the
+    requested changes.
+  display_name: MapLibre Agent Skills
+  short_description: Develop MapLibre GIS maps and vector tile styles
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  default_prompt: Use $threejs-game-skills to review my project and implement the
+    requested changes.
+  display_name: Three.js Game Skills
+  short_description: Build, profile and test Three.js WebGL games
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
